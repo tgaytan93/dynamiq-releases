@@ -1,2 +1,2 @@
 # dynamiq-releases
-Release downloads for DYNAMIQ plugins and the DYNAMI SUITE app.
+Release downloads for DYNAMIQ plugins and the DYNAMIQ SUITE app.
